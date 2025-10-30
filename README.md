@@ -158,7 +158,7 @@ Ao desenvolver este projeto, foram aplicados os seguintes conceitos:
 
 ## 👨‍💻 Autor
 
-**Julio Okuda**
+**Lucas Yudy**
 - Disciplina: Programação Web
 - Unidade 2 - Seção 3.1: Layouts Flexíveis
 
