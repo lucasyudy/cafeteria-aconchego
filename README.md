@@ -1,4 +1,5 @@
 # 🍵 Cafeteria Aconchego - Website Responsivo
+[![Deploy](https://img.shields.io/badge/GitHub%20Pages-Live%20Demo-brightgreen?style=for-the-badge&logo=github)](https://lucasyudy.github.io/cafeteria-aconchego/)
 
 ## 📋 Sobre o Projeto
 
