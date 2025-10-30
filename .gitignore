@@ -1,0 +1,40 @@
+# =============================================
+# .gitignore para Projetos Web
+# =============================================
+
+# Dependências e Pacotes
+# Ignora pastas de gerenciadores de pacotes como npm, yarn, bower, etc.
+/node_modules/
+/bower_components/
+
+# Arquivos de Build e Distribuição
+# Ignora pastas de saída de builds (produção).
+/dist/
+/build/
+/public/
+
+# Arquivos de Log
+# Ignora logs gerados por aplicações ou pacotes.
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Arquivos de Ambiente
+# Nunca versione arquivos com senhas, chaves de API ou segredos.
+.env
+.env.local
+.env.*.local
+
+# Arquivos de Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Pastas de Cache de Pré-processadores CSS
+.sass-cache/
+.node-sass/
+
+# Pastas de Configuração de Editores e IDEs
+.vscode/
+.idea/
+

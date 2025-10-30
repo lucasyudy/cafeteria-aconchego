@@ -1,0 +1,482 @@
+/* =============================================
+   CAFETERIA ACONCHEGO - CSS PRINCIPAL
+   ============================================= */
+
+/* Variáveis CSS - Paleta de Cores da Marca */
+:root {
+    --primary-brown: #8B4513;    /* Marrom principal */
+    --accent-gold: #FFD700;      /* Dourado destaque */
+    --cream: #FFF8DC;            /* Fundo creme */
+    --text-dark: #333333;        /* Texto escuro */
+    --text-light: #FFFFFF;       /* Texto claro */
+}
+
+/* Reset e Configurações Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--cream);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* =============================================
+   HEADER E NAVEGAÇÃO - MOBILE FIRST
+   ============================================= */
+
+header {
+    background-color: var(--primary-brown);
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.navegacao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.logo h1 {
+    color: var(--text-light);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+}
+
+.menu li a {
+    color: var(--text-light);
+    padding: 0.5rem 1rem;
+    display: block;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+}
+
+.menu li a:hover {
+    background-color: var(--accent-gold);
+    color: var(--text-dark);
+}
+
+/* =============================================
+   BANNER HERO - MOBILE FIRST
+   ============================================= */
+
+.banner {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                url('../images/banner.jpg') center/cover no-repeat;
+    min-height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.banner-content h2 {
+    color: var(--text-light);
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.subtitulo {
+    color: var(--text-light);
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+.btn-cardapio {
+    display: inline-block;
+    background-color: var(--accent-gold);
+    color: var(--text-dark);
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    min-width: 44px;
+    min-height: 44px;
+}
+
+.btn-cardapio:hover {
+    background-color: var(--primary-brown);
+    color: var(--text-light);
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* =============================================
+   CONTAINER E SEÇÕES - MOBILE FIRST
+   ============================================= */
+
+.container {
+    padding: 1rem;
+    width: 100%;
+}
+
+.secao-cardapio,
+.secao-sobre {
+    padding: 3rem 0;
+}
+
+.titulo-secao {
+    text-align: center;
+    font-size: 1.5rem;
+    color: var(--primary-brown);
+    margin-bottom: 2rem;
+    position: relative;
+    padding-bottom: 1rem;
+}
+
+.titulo-secao::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background-color: var(--accent-gold);
+}
+
+/* =============================================
+   GRID DE PRODUTOS - FLEXBOX MOBILE FIRST
+   ============================================= */
+
+.grid-produtos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.produto {
+    flex: 1 1 300px;
+    max-width: 350px;
+    background-color: var(--text-light);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.produto-imagem {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.produto-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.produto:hover .produto-imagem img {
+    transform: scale(1.1);
+}
+
+.produto-info {
+    padding: 1.5rem;
+}
+
+.produto-info h3 {
+    color: var(--primary-brown);
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.descricao {
+    color: var(--text-dark);
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+.preco {
+    color: var(--primary-brown);       /* Marrom */
+    background-color: var(--cream);    /* Creme */
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 0.35em 0.7em;
+    border-radius: 0.3em;
+    display: inline-block;
+}
+
+/* =============================================
+   SEÇÃO SOBRE - MOBILE FIRST
+   ============================================= */
+
+.secao-sobre {
+    background-color: var(--text-light);
+}
+
+.sobre-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.sobre-imagem {
+    width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.sobre-texto h3 {
+    color: var(--primary-brown);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.sobre-texto p {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    line-height: 1.8;
+    text-align: left;
+}
+
+/* =============================================
+   FOOTER - MOBILE FIRST
+   ============================================= */
+
+.footer {
+    background-color: var(--primary-brown);
+    color: var(--text-light);
+    padding: 2rem 0 1rem;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-coluna h3 {
+    color: var(--accent-gold);
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.footer-coluna p {
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.redes-sociais {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.redes-sociais a {
+    color: var(--text-light);
+    transition: color 0.3s ease;
+}
+
+.redes-sociais a:hover {
+    color: var(--accent-gold);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* =============================================
+   MEDIA QUERIES - TABLET (481px - 768px)
+   ============================================= */
+
+@media (min-width: 481px) {
+    /* Container */
+    .container {
+        padding: 2rem;
+    }
+
+    /* Navegação */
+    .navegacao {
+        flex-direction: row;
+    }
+
+    .logo h1 {
+        margin-bottom: 0;
+    }
+
+    .menu {
+        flex-direction: row;
+        width: auto;
+    }
+
+    /* Banner Hero */
+    .banner {
+        min-height: 60vh;
+    }
+
+    .banner-content h2 {
+        font-size: 2.5rem;
+    }
+
+    /* Títulos */
+    .titulo-secao {
+        font-size: 2rem;
+    }
+
+    /* Grid de Produtos - 2 colunas */
+    .grid-produtos {
+        gap: 1.5rem;
+    }
+
+    .produto {
+        flex: 1 1 calc(50% - 1rem);
+    }
+
+    /* Seção Sobre */
+    .sobre-content {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .sobre-imagem {
+        flex: 0 0 40%;
+    }
+
+    .sobre-texto {
+        flex: 1;
+    }
+
+    /* Footer */
+    .footer-content {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .redes-sociais {
+        flex-direction: row;
+        gap: 1rem;
+    }
+}
+
+/* =============================================
+   MEDIA QUERIES - DESKTOP (769px+)
+   ============================================= */
+
+@media (min-width: 769px) {
+    /* Container */
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    /* Banner Hero */
+    .banner {
+        min-height: 70vh;
+    }
+
+    .banner-content h2 {
+        font-size: 3rem;
+    }
+
+    .subtitulo {
+        font-size: 1.5rem;
+    }
+
+    /* Títulos */
+    .titulo-secao {
+        font-size: 2.5rem;
+    }
+
+    /* Grid de Produtos - 3 colunas */
+    .grid-produtos {
+        gap: 2rem;
+    }
+
+    .produto {
+        flex: 1 1 calc(33.333% - 1.5rem);
+    }
+
+    /* Seção Sobre */
+    .sobre-texto h3 {
+        font-size: 2rem;
+    }
+
+    .sobre-texto p {
+        font-size: 1.1rem;
+    }
+
+    /* Footer */
+    .footer-coluna h3 {
+        font-size: 1.3rem;
+    }
+}
+
+/* =============================================
+   MEDIA QUERY EXTRA - DESKTOP LARGE (1200px+)
+   ============================================= */
+
+@media (min-width: 1200px) {
+    /* Grid de Produtos - 4 colunas para telas grandes */
+    .produto {
+        flex: 1 1 calc(25% - 1.5rem);
+    }
+}
+
+/* =============================================
+   ACESSIBILIDADE E PERFORMANCE
+   ============================================= */
+
+/* Prefers Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Focus para acessibilidade */
+a:focus,
+button:focus {
+    outline: 3px solid var(--accent-gold);
+    outline-offset: 2px;
+}
